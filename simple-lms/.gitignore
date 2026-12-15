@@ -30,6 +30,10 @@ media/
 .coverage
 htmlcov/
 
+# Local CSV data
+csv_data/user-data.csv
+csv_data/member-data.csv
+
 # IDE and editor
 .vscode/
 .idea/
